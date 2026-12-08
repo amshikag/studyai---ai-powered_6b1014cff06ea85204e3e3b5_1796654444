@@ -1,0 +1,2 @@
+Data Science is the study of data.
+It uses Python, statistics and machine learning.
