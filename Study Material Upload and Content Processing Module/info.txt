@@ -1,0 +1,47 @@
+
+STUDYAI PROJECT
+
+MODULE 1:
+Study Material Upload and Content Processing
+
+OBJECTIVE:
+To develop a module that allows students to upload study materials and extract readable text from different document formats.
+
+FUNCTIONALITIES:
+
+1. PDF File Upload
+2. DOCX File Upload
+3. TXT File Upload
+4. Text Extraction
+5. File Format Validation
+6. Empty Content Validation
+7. Unique Material ID Generation
+8. Firebase Firestore Integration
+9. Local JSON Storage
+10. Retrieve Uploaded Study Materials
+
+TECHNOLOGIES:
+- Python
+- Flask
+- PyPDF2
+- python-docx
+- Firebase Firestore
+- REST API
+
+BACKEND:
+Flask REST API
+
+STORAGE:
+Firebase Firestore / Local JSON
+
+SUPPORTED FORMATS:
+PDF, DOCX, TXT
+
+MAXIMUM FILE SIZE:
+15 MB
+
+EXPECTED RESULT:
+The system successfully uploads study materials, extracts text, validates the content, and stores the processed material for further AI-based learning operations.
+
+FUTURE INTEGRATION:
+The extracted study material will be used by the AI Summary and Flashcard Generation Module and AI Quiz Generation Module.
